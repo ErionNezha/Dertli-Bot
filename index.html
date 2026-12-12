@@ -3,12 +3,22 @@
 <html lang="sq">
 <head>
 <meta charset="UTF-8">
-<!-- This site is hosted on Netlify. Anyone can build and deploy a site
-     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=73ec2859-8337-4f47-a2d4-2c1d0ec9b9be
-     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dertli Bot</title>
-<link rel="icon" type="image/png" href="logo.png">
+<title>Dertli Bot — Asistenti yt AI në shqip</title>
+<meta name="description" content="Dertli Bot — asistenti AI që flet shqip: pyetje, përkthime, ide, foto dhe zë, drejtpërdrejt nga shfletuesi. Krijuar nga Erion Nezha.">
+<link rel="canonical" href="https://dertlibot.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dertli Bot">
+<meta property="og:title" content="Dertli Bot — Asistenti yt AI në shqip">
+<meta property="og:description" content="Pyetje, përkthime, ide, foto dhe zë — në shqip, drejtpërdrejt nga shfletuesi.">
+<meta property="og:url" content="https://dertlibot.netlify.app/">
+<meta property="og:image" content="https://dertlibot.netlify.app/icon-512.png">
+<meta property="og:locale" content="sq_AL">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dertli Bot — Asistenti yt AI në shqip">
+<meta name="twitter:description" content="Pyetje, përkthime, ide, foto dhe zë — në shqip, drejtpërdrejt nga shfletuesi.">
+<meta name="twitter:image" content="https://dertlibot.netlify.app/icon-512.png">
+<link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0a0a0b">
@@ -26,7 +36,7 @@
 <div class="chat-shell">
   <header class="chat-header">
     <div class="bot-identity">
-      <div class="bot-avatar" id="bot-avatar"><img src="logo.png" alt="Dertli Bot"></div>
+      <div class="bot-avatar" id="bot-avatar"><img src="icon-192.png" alt="Dertli Bot" width="44" height="44"></div>
       <div class="bot-titles">
         <div class="bot-name" id="bot-name">Dertli Bot</div>
         <div class="bot-subtitle" id="bot-subtitle"></div>
@@ -45,12 +55,13 @@
   <div id="suggestions" class="suggestions"></div>
 
   <form id="chat-form" class="chat-input" autocomplete="off">
-    <button id="attach-btn" type="button" class="icon-btn" title="Dërgo foto">📎</button>
+    <button id="attach-btn" type="button" class="icon-btn" title="Dërgo foto" aria-label="Dërgo foto">📎</button>
     <input id="image-input" type="file" accept="image/*" hidden>
-    <input id="user-input" type="text" placeholder="Shkruaj mesazhin..." autocomplete="off">
-    <button id="mic-btn" type="button" class="icon-btn" title="Fol">🎤</button>
-    <button id="send-btn" type="submit" title="Dërgo">➤</button>
+    <input id="user-input" type="text" placeholder="Shkruaj mesazhin..." aria-label="Mesazhi yt" autocomplete="off">
+    <button id="mic-btn" type="button" class="icon-btn" title="Fol" aria-label="Fol me zë">🎤</button>
+    <button id="send-btn" type="submit" title="Dërgo" aria-label="Dërgo mesazhin">➤</button>
   </form>
+  <footer style="text-align:center;padding:6px 12px 10px;font-size:11px;color:#8a8a93">Krijuar nga Erion Nezha</footer>
 </div>
 <script>
 if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}
